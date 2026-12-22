@@ -1,4 +1,9 @@
-<p align="center"><img src="assets/cli-banner.png" alt="WebWarden" width="560"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/webwarden-banner-dark.png">
+    <img src="assets/webwarden-banner-light.png" alt="WebWarden" width="520">
+  </picture>
+</p>
 
 <p align="center"><b>Website security and bug scanner.</b><br>
 Give it a URL and it returns a prioritized report of security problems and bugs,<br>
